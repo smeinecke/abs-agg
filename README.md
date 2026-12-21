@@ -123,7 +123,7 @@ Environment variables:
 | `AUTH_TOKEN`                       | No                        | Enables and uses value as authentication                                     |
 | `PROVIDER_WHITELIST`               | No                        | Comma-separated provider IDs to load (default: all available providers)      |
 | `HARDCOVER_TOKEN`                  | No                        | API token for Hardcover provider                                             |
-| `GOODREADS_KEY`                    | No                        | API key for Goodreads provider                                               |
+| `GOODREADS_API_KEY`                | No                        | API key for Goodreads provider                                               |
 | `DEEZER_ACCESS_TOKEN`              | No                        | Token for higher rate limits                                                 |
 | `SPOTIFY_CLIENT_ID`                | Only for Spotify          | Spotify Web API client ID                                                    |
 | `SPOTIFY_CLIENT_SECRET`            | Only for Spotify          | Spotify Web API client secret                                                |
